@@ -29,6 +29,6 @@ ODD
 ```
 
 ## Result
-```
+
 The Python program to check whether a given number is even or odd using if...else statements was written and executed successfully, and the output was verified.
-```
+
